@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+.venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+
+# Mac OS
+.DS_Store
+
+# Project Specific - Data & Logs
+data/
+logs/
+outputs/
+refers/
+
+# Live Trading Portfolios (Ignore account status files)
+live_trading/portfolios/*.json
+
+# Generated Stock Selection Results
+stock_selection/*.csv
+
+# Streamlit
+.streamlit/
+.streamlit/secrets.toml
+
+# Temporary files
+*.log
+tmp/
+temp/
